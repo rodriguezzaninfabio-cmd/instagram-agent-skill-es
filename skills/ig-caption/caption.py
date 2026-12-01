@@ -68,7 +68,7 @@ ASKS = [
     (re.compile(r"(?i)\bcompart[ií](?:lo|la)?\b|\bcomp[aá]rtelo\b|\bm[aá]ndaselo\b|\bmandáselo\b"), "compartir"),
     (re.compile(r"(?i)\bsegu[ií](?:me|nos)\b|\bs[ií]gueme\b"), "seguir"),
     (re.compile(r"(?i)\blink en (?:la |mi )?(?:bio|perfil)\b"), "link en la bio"),
-    (re.compile(r"(?i)\b(?:desliz[aá]|pas[aá]|toc[aá])\b"), "deslizar o tocar"),
+    (re.compile(r"(?i)\b(?:deslizá|pasá|tocá)\b"), "deslizar o tocar"),
     (re.compile(r"(?i)\bcontame\b|\bdecime\b|\bcontanos\b|¿cu[aá]l (?:eleg|prefer)|¿qu[eé] har[ií]as\b"), "responder una pregunta"),
     (re.compile(r"(?i)\breserv[aá]\b|\breservá tu\b|\bhac[eé] tu reserva\b|\bped[ií] (?:por|ya)\b"), "reservar o pedir"),
     (re.compile(r"(?i)\betiquet[aá] a\b"), "etiquetar"),
