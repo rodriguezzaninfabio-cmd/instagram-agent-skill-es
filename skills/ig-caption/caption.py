@@ -71,7 +71,7 @@ ASKS = [
     (re.compile(r"(?i)\b(?:deslizá|pasá|tocá)\b"), "deslizar o tocar"),
     (re.compile(r"(?i)\bcontame\b|\bdecime\b|\bcontanos\b|¿cu[aá]l (?:eleg|prefer)|¿qu[eé] har[ií]as\b"), "responder una pregunta"),
     (re.compile(r"(?i)\breserv[aá]\b|\breservá tu\b|\bhac[eé] tu reserva\b|\bped[ií] (?:por|ya)\b"), "reservar o pedir"),
-    (re.compile(r"(?i)\betiquet[aá] a\b"), "etiquetar"),
+    (re.compile(r"(?i)\betiquet[aá] (?:a|al)\b"), "etiquetar"),
 ]
 
 FILLER_TAGS = {"#viral", "#fyp", "#explore", "#explorepage", "#foryou", "#foryoupage",
