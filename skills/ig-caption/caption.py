@@ -64,6 +64,7 @@ ASKS = [
     # español (voseo y neutro)
     (re.compile(r"\b(?:[Cc]oment[aá]|[Ee]scrib[ií]|[Cc]omenten|[Ee]scriban|[Pp]on[eé]) (?:la palabra |\")?[A-ZÁÉÍÓÚÑ0-9]{2,}\b"), "comentar una palabra clave"),
     (re.compile(r"(?i)\b(?:mand[aá]me|escrib[ií]me|mandanos|escribinos)\b(?: (?:un )?(?:dm|mensaje|md|privado))?|\bpor (?:dm|md|privado)\b"), "mandame un mensaje"),
+    (re.compile(r"(?i)\bcoment[aá] (?:tu|el|la|los|las|cómo|como|abajo|qué|que)\b|\bdejá tu comentario\b"), "comentar"),
     (re.compile(r"(?i)\bguard[aá](?:lo|la|te)?\b|\bguarden\b"), "guardar"),
     (re.compile(r"(?i)\bcompart[ií](?:lo|la)?\b|\bcomp[aá]rtelo\b|\bm[aá]ndaselo\b|\bmandáselo\b"), "compartir"),
     (re.compile(r"(?i)\bsegu[ií](?:me|nos)\b|\bs[ií]gueme\b"), "seguir"),

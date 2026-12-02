@@ -265,12 +265,29 @@ def first_person_verbs(text):
             and not m.group(0).lower().endswith(("mente", "nte", "che", "re", "de", "se", "le", "ne", "me", "te", "ve", "pe", "be", "ce", "ge", "que"))]
 
 
+# Voseo: "acertás", "tenés", "venís" (presente) y "acertá", "vení" (imperativo).
+NOT_VOSEO = {"más", "mas", "después", "despues", "además", "jamás", "atrás", "país", "través",
+             "inglés", "francés", "interés", "café", "aquí", "así", "allí", "ahí", "está",
+             "también", "mamá", "papá", "sofá", "menú", "maní", "ají", "bebé", "recién", "quién",
+             "según", "algún", "ningún", "acá", "allá", "mitá", "está", "será", "habrá", "irá"}
+VOSEO_RE = re.compile(r"\b[a-záéíóúñ]{3,}(?:ás|és|ís)\b", re.IGNORECASE)
+
+
+def voseo(text):
+    return [m.group(0) for m in VOSEO_RE.finditer(text) if m.group(0).lower() not in NOT_VOSEO]
+
+
+def voseo_imperative(token):
+    t = token.lower()
+    return len(t) > 3 and t[-1] in "áéí" and t not in NOT_VOSEO
+
+
 def check_address(text):
     """Le habla a alguien, o queda flotando en el aire."""
     w = [norm(x) for x in words(text)]
-    if SECOND_PERSON.search(text):
+    if SECOND_PERSON.search(text) or voseo(text):
         return 100.0, "le habla al que mira"
-    if w and w[0] in IMPERATIVES:
+    if w and (w[0] in IMPERATIVES or voseo_imperative(w[0])):
         return 90.0, f"arranca con un imperativo (\"{w[0]}\")"
     if FIRST_PERSON.search(text) or first_person_verbs(text):
         return 70.0, "primera persona, sin nombrar al que mira"
