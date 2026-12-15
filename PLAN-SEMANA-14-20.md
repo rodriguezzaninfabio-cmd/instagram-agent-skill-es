@@ -20,8 +20,8 @@
 | DOM 20 | 19:00 | REEL | Prueba | Así se vivió la final en el SportBar | Se edita el domingo con lo que grabes el sábado |
 
 ## MAR 15 · Reel café con leche (16,5 s)
-Archivo: `mar-reel/reel-mar-cafe-con-leche.mp4`
-Carteles: TU CAFÉ CON LECHE DE $4.000 → RECIÉN MOLIDO → ESPRESSO CON CREMA → LECHE ESPUMADA → SERVIDA DE A POCO → Y A TU MESA → CON MEDIALUNA + $850 → SPORTBAR CAFÉ + dirección.
+Archivo: `mar-reel/reel-mar-cafe-con-leche-v2.mp4` (con fotos reales de café con medialuna y chipá)
+Carteles: TU CAFÉ CON LECHE DE $4.000 → RECIÉN MOLIDO → ESPRESSO CON CREMA → LECHE ESPUMADA → SERVIDA DE A POCO → Y A TU MESA → CON MEDIALUNA + $850 (foto real) → TAMBIÉN HAY CHIPÁ (foto real) → SPORTBAR CAFÉ + dirección.
 
 Caption:
 ```
