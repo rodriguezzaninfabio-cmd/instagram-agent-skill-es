@@ -35,7 +35,7 @@ Café recién molido. Espresso con crema. Y la leche la espumamos en el momento,
 ```
 
 ## MIÉ 16 · Carrusel de la carta (10 placas)
-Archivos: `../carrusel-carta/placa-01.png` a `placa-10.png`
+Archivos: `../carrusel-carta-v2/placa-01.png` a `placa-10.png` (v2 con fotos reales de tus videos y publicaciones)
 Caption:
 ```
 Nunca pidas un cortado en los penales: tarda demasiado. Para eso está el espresso doble, posta.
