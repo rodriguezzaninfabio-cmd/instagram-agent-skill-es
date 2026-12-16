@@ -12,7 +12,7 @@
 | Día | Hora | Formato | Tipo | Pieza | Estado |
 |---|---|---|---|---|---|
 | LUN 14 | — | Historias + interacción | — | 20 min de comentarios | — |
-| MAR 15 | 19:30 | REEL | Enseñar | "Tu café con leche de $4.000 se hace así, en 15 segundos." (80.8 FUERTE) | **LISTO** |
+| MAR 15 | 19:30 | REEL | Enseñar | "Café con leche y medialuna por $4.000: así se hace, en 15 segundos." (80.8 FUERTE) | **LISTO** |
 | MIÉ 16 | 19:30 | CARRUSEL | Oferta | "Nunca pidas un cortado en los penales" (la carta, 10 placas) | **LISTO** |
 | JUE 17 | — | Historias | Previa | Encuesta River o Belgrano | Guion listo, lo subís vos |
 | VIE 18 | 19:30 | REEL | Previa | "Falta 1 día para el último título del año y ya tenés dónde verlo." (75.7 FUERTE) | **LISTO** (hora confirmada: 19:30) |
@@ -20,16 +20,18 @@
 | DOM 20 | 19:00 | REEL | Prueba | Así se vivió la final en el SportBar | Se edita el domingo con lo que grabes el sábado |
 
 ## MAR 15 · Reel café con leche (16,5 s)
-Archivo: `mar-reel/reel-mar-cafe-con-leche-v2.mp4` (con fotos reales de café con medialuna y chipá)
-Carteles: TU CAFÉ CON LECHE DE $4.000 → RECIÉN MOLIDO → ESPRESSO CON CREMA → LECHE ESPUMADA → SERVIDA DE A POCO → Y A TU MESA → CON MEDIALUNA + $850 (foto real) → TAMBIÉN HAY CHIPÁ (foto real) → SPORTBAR CAFÉ + dirección.
+Archivo: `mar-reel/reel-mar-cafe-con-leche-v3.mp4` (combo café con leche y medialuna $4.000, fotos reales)
+Carteles: CAFÉ CON LECHE Y MEDIALUNA $4.000 → RECIÉN MOLIDO → ESPRESSO CON CREMA → LECHE ESPUMADA → SERVIDA DE A POCO → Y A TU MESA → MEDIALUNA INCLUIDA (foto real) → TAMBIÉN HAY CHIPÁ (foto real) → SPORTBAR CAFÉ + dirección.
 
 Caption:
 ```
-Así sale tu café con leche de $4.000, del molinillo a la mesa. Guardalo para cuando pases por Almafuerte y 3 de Febrero.
+Café con leche y medialuna por $4.000, el combo entero.
+
+Así lo preparamos, del molinillo a la mesa. Guardalo para cuando pases por Almafuerte y 3 de Febrero.
 
 Molemos el café en el momento, sacamos el espresso con su crema y la leche te la espumamos ahí nomás. Nada de leche tibia de termo, posta.
 
-¿Buscás café en Paraná para arrancar el día? Pedite una medialuna por $850 y listo. Somos una cafetería en Paraná con fútbol en pantalla grande, así que de paso te mirás el partido con nosotros.
+¿Buscás café en Paraná para arrancar el día? Somos una cafetería en Paraná con fútbol en pantalla grande, así que de paso te mirás el partido con nosotros.
 
 #paraná #cafeteria #cafeconleche
 ```
