@@ -13,7 +13,7 @@
 |---|---|---|---|---|---|
 | LUN 14 | — | Historias + interacción | — | 20 min de comentarios | — |
 | MAR 15 | 19:30 | REEL | Enseñar | "Café con leche y medialuna por $4.000: así se hace, en 15 segundos." (80.8 FUERTE) | **LISTO** |
-| MIÉ 16 | 19:30 | CARRUSEL | Oferta | "Nunca pidas un cortado en los penales" (la carta, 10 placas) | **LISTO** |
+| MIÉ 16 | 19:30 | CARRUSEL | Oferta | "Nunca pidas un cortado en los penales" (la carta, 10 placas) | **PUBLICADO** 16/12 |
 | JUE 17 | — | Historias | Previa | Encuesta River o Belgrano | Guion listo, lo subís vos |
 | VIE 18 | 19:30 | REEL | Previa | "Falta 1 día para el último título del año y ya tenés dónde verlo." (75.7 FUERTE) | **LISTO** (hora confirmada: 19:30) |
 | SÁB 19 | todo el día | Historias | En vivo | Final Trofeo de Campeones, River vs Belgrano | Guion listo + grabar |
